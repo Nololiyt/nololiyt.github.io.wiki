@@ -1,1 +1,1 @@
-nololiyt.github.io
+[nololiyt.top](//nololiyt.top)

@@ -1,3 +1,3 @@
 Welcome to the our wiki!
 
-Here is nothing now.
+Check the sidebar to know more.
